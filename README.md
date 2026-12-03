@@ -973,3 +973,7 @@ It should preserve PearConnect's practical value while expanding its reach throu
 > One platform. One trusted request pipeline. One shared media foundation. Multiple audience sources and playback destinations.
 
 The first engineering task is a source-level audit of the actual BetterYTS and PearConnect repositories. This document defines the intended destination; the audit determines the safest path to get there.
+
+## Documentation license
+
+Unless a file states otherwise, the original documentation and planning material in this repository are licensed under the Creative Commons Attribution 4.0 International license (CC BY 4.0). Copyright (c) 2026 FoulFoxHacks. See [LICENSE](LICENSE). Third-party trademarks, linked material, and separately credited content remain with their respective owners.
